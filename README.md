@@ -6,3 +6,4 @@ Este repositorio contiene los trabajos prácticos, ejercicios y actividades desa
 - [TP N°2](./TP%20N°2%20MT.jff)
 - [TP N°4 MTc](./TP%20N°4)
 - [TP N°5 MTU](./TP%20N°5)
+- [TP N°6 MTsecuenciales](./TP%20N°6)
